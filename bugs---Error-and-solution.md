@@ -2,7 +2,7 @@
 This means  _print_r()_ function need to be used. example: echo print_r() o used var_dump(); 
 
 
-Preg_match() error: needed an update line 1424 from 
+**Preg_match() error:** 
 
 \simple_html_dom.php on line 1378 from "/^[\w-:]+$/" to "/^[\w\-:]+$/";
 \simple_html_dom.php on line 679 from $pattern = "/([\w-:\*]*)(?:\#([\w-]+)|\.([\w-]+))?(?:\[@?(!?[\w-:]+)(?:([!*^$]?=)[\"']?(.*?)[\"']?)?\])?([\/, ]+)/is"; to $pattern = "/([\w\-:\*]*)(?:\#([\w\-]+)|\.([\w\-]+))?(?:\[@?(!?[\w\-:]+)(?:([!*^$]?=)[\"']?(.*?)[\"']?)?\])?([\/, ]+)/is";
