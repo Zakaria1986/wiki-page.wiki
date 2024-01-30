@@ -55,4 +55,4 @@ Now in PHP 8, properties can be use declared once in the constructor methods sim
 
 In php 8 has Match statement that case achieve the same things as witch statement. but Match() function much of concise than witch statement. 
 
-Example: ['https://stitcher.io/blog/php-8-match-or-switch']('https://stitcher.io/blog/php-8-match-or-switch')
+Example: ['https://stitcher.io/blog/php-8-match-or-switch'](https://stitcher.io/blog/php-8-match-or-switch)
