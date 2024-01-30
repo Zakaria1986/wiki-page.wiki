@@ -50,3 +50,9 @@ class CustomerDTO
 `````````
 
 Now in PHP 8, properties can be use declared once in the constructor methods simply by adding visibility modifier, public or private. 
+
+## Match() and Witch Statement:
+
+In php 8 has Match statement that case achieve the same things as witch statement. but Match() function much of concise than witch statement. 
+
+Example: ['https://stitcher.io/blog/php-8-match-or-switch']('https://stitcher.io/blog/php-8-match-or-switch')
