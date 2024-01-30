@@ -37,5 +37,35 @@ Note:_ in php7 the namespace and imports are done slightly differently_
 Classes can be extended by the use of keyword "extend" follow up by a class name. Which will inherit all the property of class and accessible by the current class. 
 
 
+## Closure::call()
 
+This is a way to bind a method/function to a class for example: 
+
+`` <?php 
+
+class User { 
+	private $username; 
+	private $email; 
+
+public function __construct($username, $email) { 
+		$this->username = $username; 
+		$this->email= $email; 
+	} 
+} 
+
+$getUserEmail = function() { 
+	return $this->username. ' email address is '.$this->email; 
+}; 
+
+$user = new User('abc','abc@gmail.com'); 
+
+// Using PHP5 
+$email = $getUserEmail->bindTo($user, 'User'); 
+echo $email().' '; 
+
+// Using PHP7 
+echo $getUserEmail->call($user); 
+?> 
+
+``
 
