@@ -104,14 +104,16 @@ exception error handing example:
 
 try { 
     $user = new User(); 
-    echo sum('Test', 2); 
+      
+    // Syntax error for var_dump in below line 
+    $result = eval("var_dup(1);"); 
 } catch(Exception $e) { 
     echo $e->getMessage(); 
 } catch(Error $e) { 
-    echo '<strong>'.get_class($e). 'on line '. 
-        $e->getLine().':</strong>'.$e->getMessage().'<br>'; 
+    echo '<strong>'.get_class($e). ' on line '.$e->getLine() 
+        .':</strong>'.$e->getMessage().'<br>'; 
 } 
    
-?>
+?> 
 
 ``````````````````````````````
