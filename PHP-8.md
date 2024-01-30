@@ -56,3 +56,14 @@ Now in PHP 8, properties can be use declared once in the constructor methods sim
 In php 8 has Match statement that case achieve the same things as witch statement. but Match() function much of concise than witch statement. 
 
 Example: ['https://stitcher.io/blog/php-8-match-or-switch'](https://stitcher.io/blog/php-8-match-or-switch)
+
+## Attributes
+
+Attributes are why to add metadata to your php code code. This is usually done using array with leading hash i.e.  #['atribute']
+
+This attribute is used along with reflection class, which is a build in php object (class), use to gather information at the run time. 
+
+## trow new: 
+
+this is replacement for try, catch error convention. working with null coalesce  for example:
+```` $somenullablea ?? throw new invalidargumentException().  ````
