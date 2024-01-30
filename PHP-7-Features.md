@@ -13,3 +13,13 @@ declare(strict_types = 1);
 ** Short hand of tannery: **
 
 `` $name = $_GET['name'] ?? 'Not Found'; ``
+
+### Groped Imports and Namespaces: 
+
+Name space is used to group classes 
+
+To import new class or library the work 'USE' used to import files and libraries, for example:
+
+``namespace Test\Api\Smoke; ``
+
+`` use \PHPUnit\Framework\TestCase; ``
