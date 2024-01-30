@@ -41,7 +41,8 @@ Classes can be extended by the use of keyword "extend" follow up by a class name
 
 This is a way to bind a method/function to a class for example: 
 
-`` <?php 
+`````````````````
+ <?php 
 
 class User { 
 	private $username; 
@@ -67,5 +68,5 @@ echo $email().' ';
 echo $getUserEmail->call($user); 
 ?> 
 
-``
+`````````````````
 
