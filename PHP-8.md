@@ -67,3 +67,7 @@ This attribute is used along with reflection class, which is a build in php obje
 
 this is replacement for try, catch error convention. working with null coalesce  for example:
 ```` $somenullablea ?? throw new invalidargumentException().  ````
+
+## Str_contains('1 2 3 4','2'):
+
+in PHP 7 strpost use to find matching string then check agaist boolean value, in php 8 uisng str_contains get the same result without adding extra effort. 
