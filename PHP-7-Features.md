@@ -10,6 +10,6 @@ declare(strict_types = 1);
 
 `` $name = isset($_GET['name']) ? $_GET['name'] : 'Not Found'; ``
 
-**### Short hand of tannery: **
+** Short hand of tannery: **
 
 `` $name = $_GET['name'] ?? 'Not Found'; ``
