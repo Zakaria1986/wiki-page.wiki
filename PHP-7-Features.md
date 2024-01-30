@@ -23,3 +23,19 @@ To import new class or library the work 'USE' used to import files and libraries
 ``namespace Test\Api\Smoke; ``
 
 `` use \PHPUnit\Framework\TestCase; ``
+
+Note:_ in php7 the namespace and imports are done slightly differently_
+
+
+## Combined Comparison/Spaceship Operator:
+
+`` <=> ``
+
+##  Anonymous class in PHP 7:
+`` $anonymou = new class ``
+
+Classes can be extended by the use of keyword "extend" follow up by a class name. Which will inherit all the property of class and accessible by the current class. 
+
+
+
+
