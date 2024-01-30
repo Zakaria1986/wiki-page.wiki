@@ -28,3 +28,9 @@ Short hand of null safecheck:
 $country = $session?->user?->getAddress()?->country;
 
 ```````````````
+
+
+## Property visibilities: 
+
+This is where you use string mode of datatype for example if array use the key work 'array' if int use the work 'int' before declaring a variable. 
+
