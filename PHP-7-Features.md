@@ -70,3 +70,29 @@ echo $getUserEmail->call($user);
 
 `````````````````
 
+## Error handling
+
+When handling  error use error handling instead of exception. Error handling give you more information about the error. 
+
+where as exception error handling is used for more of front end. 
+
+Example of error handling block of code:
+
+````````````````````
+try { 
+    $user = new User(); 
+    run(null); 
+  
+// Use Error instead of exception to 
+// generate custom error message     
+} catch (Error $e) { 
+    echo '<strong>Error on Line: '.$e->getLine().' in '
+        .$e->getFile().'</strong>'. $e->getMessage().'<br>'; 
+} finally { 
+    echo 'Finally Ran...<br>'; 
+} 
+   
+?> 
+
+````````````````````
+
