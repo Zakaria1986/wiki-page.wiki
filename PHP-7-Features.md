@@ -96,3 +96,22 @@ try {
 
 ````````````````````
 
+
+exception error handing example:
+
+
+``````````````````````````````
+
+try { 
+    $user = new User(); 
+    echo sum('Test', 2); 
+} catch(Exception $e) { 
+    echo $e->getMessage(); 
+} catch(Error $e) { 
+    echo '<strong>'.get_class($e). 'on line '. 
+        $e->getLine().':</strong>'.$e->getMessage().'<br>'; 
+} 
+   
+?>
+
+``````````````````````````````
